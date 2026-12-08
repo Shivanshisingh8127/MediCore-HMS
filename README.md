@@ -157,13 +157,7 @@ npm run build
 
 ---
 
-## 8. Screenshots
-
-*Add screenshots of the MediCore Admin, Doctor, Patient, and Receptionist dashboards here.*
-
----
-
-## 9. Future Improvements
+## 8. Future Improvements
 
 - Structured recurring doctor availability slots & real-time slot picker
 - Email/SMS appointment reminders and notifications
